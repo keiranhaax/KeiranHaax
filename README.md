@@ -16,8 +16,12 @@ I work across SwiftUI, audio, agent systems, and developer tooling. Photography 
 - **[Lyra Agent](https://github.com/keiranhaax/lyra-agent)**: A standalone Hermes Agent environment for music ideation, Suno prompting, and audio analysis.
 - **[Awesome Gotchi](https://github.com/keiranhaax/awesome-gotchi-list)**: A curated collection of virtual pets, embedded companions, and AI-driven digital creatures.
 - **[Threadline](https://github.com/keiranhaax/Threadline)**: A private iMessage gateway for hosted agents and trusted execution backends. Currently in architecture and implementation planning.
+- **Ubique**: A self-hosted MCP connector that gives Claude the same file, search, and terminal tools on each of my machines through one hub. Currently in architecture and implementation planning.
 - **[Fonic HiFi](https://github.com/keiranhaax/fonic-hifi-app)**: A privacy-first, high-resolution music player for iPhone. Product preview.
 - **[Halie](https://github.com/keiranhaax/Halie-App)**: Private, on-device health intelligence built with SwiftUI, HealthKit, and Apple Foundation Models. Product preview.
+- **Granulo**: An iPhone camera with live, TouchDesigner-style blob tracking, GPU effects, and audio modulation, recorded with every effect baked in. In development.
+- **Aude**: A privacy-first iPhone app for voice and writing: on-device dictation in any app, transcription, downloadable speech models, and an AI writing keyboard, in English and Spanish. In development.
+- **Modius**: An iPhone and Apple Watch app that tracks AI coding quotas and reset times across Claude, Codex, Cursor, Copilot, and more. In development.
 
 ## Principles
 
